@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sunday-birthday/static/css/main.56a99842.css",
+    "main.js": "/sunday-birthday/static/js/main.3cbdf562.js",
+    "static/js/453.fa90ff82.chunk.js": "/sunday-birthday/static/js/453.fa90ff82.chunk.js",
+    "index.html": "/sunday-birthday/index.html",
+    "main.56a99842.css.map": "/sunday-birthday/static/css/main.56a99842.css.map",
+    "main.3cbdf562.js.map": "/sunday-birthday/static/js/main.3cbdf562.js.map",
+    "453.fa90ff82.chunk.js.map": "/sunday-birthday/static/js/453.fa90ff82.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.56a99842.css",
+    "static/js/main.3cbdf562.js"
+  ]
+}
